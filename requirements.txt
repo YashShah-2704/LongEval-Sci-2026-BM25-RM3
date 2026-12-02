@@ -1,0 +1,9 @@
+pyserini==2.4.0
+ir-measures
+ir_datasets_longeval
+pandas
+numpy
+matplotlib
+scipy
+pytest
+tqdm
